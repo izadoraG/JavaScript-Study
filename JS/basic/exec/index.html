@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        const nome = prompt("Digite seu nome?");
+        const letras = nome.length;
+        document.body.innerHTML += `o seu nome é: ${nome} <br/>`;
+        document.body.innerHTML += `seu nome tem letras ${letras} <br/>`;
+        document.body.innerHTML += `segunda letra do seu nome é: ${nome[1]}<br/>`;
+        document.body.innerHTML += `primeiro indice da letra no seu nome: ${nome.lastIndexOf("a")} <br/>`;
+        document.body.innerHTML += `ultimas 3 letras do seu nome ${nome.slice(-3)}<br/>`;
+        document.body.innerHTML += `seu nome com letras maiusculas: ${nome.toUpperCase()}<br/>`;
+    </script>
+
+</body>
+</html>
